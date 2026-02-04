@@ -17,6 +17,11 @@ function Dashboard() {
         <p>Total Clients</p>
       </div>
 
+      <div className="card-box orange">
+        <h5>6,596</h5>
+        <p>Total Clients</p>
+      </div>
+
     </div>
   );
 }
