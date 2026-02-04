@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  background: #f5f6fa;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 220px;
+  background: #2f3542;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h4 {
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.sidebar li:hover,
+.active {
+  background: #1e90ff;
+}
+
+/* MAIN */
+
+.main {
+  width: 100%;
+}
+
+/* HEADER */
+
+.header {
+  height: 60px;
+  background: white;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.user {
+  width: 35px;
+  height: 35px;
+  background: #3498db;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* DASHBOARD CARDS */
+
+.cards {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card-box {
+  width: 220px;
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.blue { background:#3498db; }
+.green { background:#2ecc71; }
+.orange { background:#e67e22; }
+
+/* TABLE */
+
+.form-btn {
+  background: #3498db;
+  padding: 6px 15px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
